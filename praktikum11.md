@@ -1,14 +1,14 @@
 # Praktikum 11 - Sissejuhatus võrgutehnoloogiasse
 Operatsioonisüsteemide kursuse üheteistkümnes praktikum. Aega kulus 1.5 tundi.
 
-Praktikumi käigus tegelesin virtuaalvõrkude ja mitme võrguliidesega virtuaalmasinate ülesseadmisega.
+Praktikumi käigus tegelesin virtuaalvõrkude ja mitme võrguliidesega virtuaalmasinate ülesseadmisega.  
 Juhend: https://courses.cs.ut.ee/2026/os/fall/Main/Praktikum11
 
 ## Tõestus
 ### Ülesanne 1: Võrguaadresside arvutamine ja konfigureerimine
 Martiklinumber: 18
 
-Masin `ruuter1`:
+#### Masin `ruuter1`:
 ```
 eth1:
 staatiline IP: 192.168.18.1
@@ -18,7 +18,7 @@ leviaadress (broadcast): 192.168.18.255
 ```
 <img width="936" height="750" alt="image" src="https://github.com/user-attachments/assets/5777a266-a353-4a54-936d-96c30cb6262b" />
 
-Masin `ruuter2`:
+#### Masin `ruuter2`:
 ```
 eth0:
 staatiline IP: 192.168.18.2
@@ -34,7 +34,7 @@ leviaadress (broadcast): 192.168.19.127
 ```
 <img width="822" height="773" alt="image" src="https://github.com/user-attachments/assets/7b4a1da1-1862-464a-af63-118743fedaee" />
 
-Masin `klient`:
+#### Masin `klient`:
 ```
 eth0:
 staatiline IP: 192.168.19.66
